@@ -67,13 +67,13 @@ _Image 2: Activity Diagram_
 ### Class diagram 
 Now, we are delving deeper into the implementation, and for this purpose, we are utilizing a class diagram. This diagram illustrates the connections between different parts of the system in the code. However, it is important to note that it does not represent specific implementation details. Instead, it employs boxes to identify the various components of the system, giving you a structured overview of the code organization.
 
-![mki_budgetfile_mvvm drawio (2)](https://github.com/Brink-Software/Ibis.MKI/assets/101554282/8b9ed7b8-6e39-4b39-b04a-edde794951a9)
+![mki_budgetfile_mvvm drawio (2)](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/b2973bb8-9b2a-41d9-b1ff-bc7dd8ae4102)
 
 _Image 3: Entire Class Diagram_
 
 Initially, the class diagram might appear large, but there is no need for concern; it is actually quite straightforward. We will provide detailed explanations for each component, breaking down the complexity to ensure clear comprehension.
 
-![ClassdiagramBudgetfileTop](https://github.com/Brink-Software/Ibis.MKI/assets/101554282/754f376b-1e3e-43a2-9b6c-68e31c43c28e)
+![ClassdiagramBudgetfileTop](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/1a551f95-886a-4f8b-bdf9-598e72c6f577)
 
 _Image 4: Top part of the Class Diagram_
 
@@ -82,7 +82,8 @@ Image 4 showcases the upper section of the diagram, which handles the task of re
 
 The bottom part is more important; this shows how the rows, columns, and cells are structured.
 
-![ClassdiagramBudgetfileBot](https://github.com/Brink-Software/Ibis.MKI/assets/101554282/a60f792e-b366-4b24-a1fe-3f8711573820)
+![ClassdiagramBudgetfileBot](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/c93ef147-78e5-408e-9d41-da9786c03877)
+
 
 _Image 5: Bottom part of the Class Diagram_
 
