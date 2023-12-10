@@ -58,7 +58,7 @@ _Image 1: Context Diagram_
 
 The activity diagram serves as a visual representation used to display the system's design. It effectively illustrates how various components within the system collaborate. This diagram primarily emphasizes on showcasing the system's flow, maintaining a high level of abstraction. When examining the diagram, you will notice the presence of the MVVM pattern. It is essential to remember that this activity diagram does not depict the Models (as models do not have activity); the Models are employed by the ViewModels.
 
-![Activity diagram](https://github.com/Brink-Software/Ibis.MKI/assets/101554282/eb5053b9-c395-4261-a1d5-687386936336)
+![Activity diagram](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/dbf98705-a1f8-43bf-97a2-a47dfb0a9257)
 
 _Image 2: Activity Diagram_
 
