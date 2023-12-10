@@ -48,7 +48,7 @@ In this chapter, we will demonstrate how each component interacts with one anoth
 
 We are presenting a Context diagram, as it offers a high-level overview of our system. This diagram provides a common understanding of the system's structure, allowing us to get into some detail later. It is important to note that this diagram is not a direct one-to-one representation of the actual code; its purpose is to provide a superficial yet comprehensive illustration of how the system operates.
 
-![context diagram (3)](https://github.com/Brink-Software/Ibis.MKI/assets/101554282/d8659ba1-f7dc-42fb-b605-797b8702a7f6)
+![context diagram (3)](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/c415a7b8-d346-4e7d-b550-3eadf1398cab)
 
 _Image 1: Context Diagram_
 
