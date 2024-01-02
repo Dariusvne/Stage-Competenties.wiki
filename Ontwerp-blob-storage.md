@@ -14,4 +14,4 @@ We have to develop a file attachment in the productcard. The project uses Azure,
 
 * **Server implementation**: This option makes use of the server to send an attachment to the Blob storage. An advantage of this, is the ability to apply input validation to incoming files. however, this implementation would be a bit slower, since the file has to go to the server first before it is send to the blob storage.
 
-* **Client implementation**: In this case the client communicates with the Blob Directly. This is fast, since the server is not included in the communication. It also means that larger files are allowed, because we wont have to temporarly save them on the server. A downside is the lack of input validation, we have to rely on Azure to be able to verify the attachment.  
+* **Client implementation**: In this case the client communicates with the Blob Directly. This is fast, since the server is not included in the communication. It also means that larger files are allowed, because we wont have to temporarly save them on the server. A downside is the lack of input validation, we have to rely on Azure to be able to verify the attachment. 
