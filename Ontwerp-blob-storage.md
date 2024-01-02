@@ -12,4 +12,5 @@ We have to develop a file attachment in the productcard. The project uses Azure,
 
 # options considered
 
-* 
+* **Calling Blob via Server**: 
+* **Calling Blob via Client**:
