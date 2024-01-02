@@ -12,5 +12,5 @@ We have to develop a file attachment in the productcard. The project uses Azure,
 
 # options considered
 
-* **Calling Blob via Server**: 
-* **Calling Blob via Client**:
+* **Server implementation**: This option makes use of the server to send an attachment to the Blob storage. An advantage of this, is the ability to apply input validation to incoming files. however, this implementation would be a bit slower, since the file has to go to the server first before it is send to the blob storage.
+* **Client implementation**:
