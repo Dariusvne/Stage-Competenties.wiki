@@ -41,3 +41,4 @@ This context diagram provides an overview of the flow and interactions among dif
 
 _Image 2: Sequence diagram_
 
+## Implications
