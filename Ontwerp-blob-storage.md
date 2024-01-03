@@ -28,7 +28,7 @@ Within this chapter the design will be shown using a class diagram and a sequenc
 
 ## Class diagram
 
-The code is structured uing the MVVM principles (see: [MVVM](https://github.com/Brink-Software/Ibis.MKI/wiki/%5BADR-007%5D-MVVM-Design-Pattern-in-the-ProductCard-Epic)). This can be seen in the class diagram below:
+The code is structered in the same way as the Units in the code:
 
 ![Class Diagram](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/4d1418ec-a410-43f3-bb86-2683d9ddeed3)
 
