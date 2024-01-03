@@ -23,4 +23,4 @@ We have to develop a file attachment in the productcard. The project uses Azure,
 
 ## Implementation
 
-![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/8dc8de6f-0f65-4b67-963d-38ab6a44a2f5)
+![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/781cfafd-a107-4a3c-b959-7beb4a4ef609)
