@@ -19,7 +19,8 @@ We have to develop a file attachment in the productcard. The project uses Azure,
 # Reason for decision
 
  1. **Performance**: The speed is very important, so to gain the maximum amount of performance we decided to not include the server
- 2. ** 
+ 2. **Security**: Making sure the files do not contain malious scripts is not one of our concerns. We will never download the attachments of the users.
+ 3. **Validation**: Input validation can be done when the files arrive in the Azure Blob.
 
 ## Implementation
 
