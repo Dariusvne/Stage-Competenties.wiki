@@ -28,10 +28,14 @@ Within this chapter the design will be shown using a class diagram and a sequenc
 
 ## Class diagram
 
+
 ![Class Diagram](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/4d1418ec-a410-43f3-bb86-2683d9ddeed3)
+
+The code is structured uing the MVVM principles (see: [MVVM](https://github.com/Brink-Software/Ibis.MKI/wiki/%5BADR-007%5D-MVVM-Design-Pattern-in-the-ProductCard-Epic))
 _Image 1: Class diagram_
 
 ## Context diagram
 ![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
+
 _Image 2: Sequence diagram_
 
