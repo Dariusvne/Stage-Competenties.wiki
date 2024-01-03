@@ -10,8 +10,17 @@ Implementation of the blob storage will be done communicating with the Azure blo
 
 We have to develop a file attachment in the productcard. The project uses Azure, so the decision was made to use Azure Blob for this requirement. There are different ways to implement the Blob storage, next section will go into the options.
 
-# options considered
+# Options considered
 
 * **Server implementation**: This option makes use of the server to send an attachment to the Blob storage. An advantage of this, is the ability to apply input validation to incoming files. however, this implementation would be a bit slower, since the file has to go to the server first before it is send to the blob storage.
 
 * **Client implementation**: In this case the client communicates with the Blob Directly. This is fast, since the server is not included in the communication. It also means that larger files are allowed, because we wont have to temporarly save them on the server. A downside is the lack of input validation, we have to rely on Azure to be able to verify the attachment. 
+
+# Reason for decision
+
+* 
+
+
+## Implementation
+
+![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/8dc8de6f-0f65-4b67-963d-38ab6a44a2f5)
