@@ -28,8 +28,7 @@ Within this chapter the design will be shown using a class diagram and a sequenc
 
 ![Class Diagram](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/4d1418ec-a410-43f3-bb86-2683d9ddeed3)
 
-_Class Diagram_
-
+_Image 1: Class Diagram_
 
 
 ![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
