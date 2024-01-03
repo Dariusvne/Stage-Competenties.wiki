@@ -18,8 +18,8 @@ We have to develop a file attachment in the productcard. The project uses Azure,
 
 # Reason for decision
 
-* 
-
+ 1. **Performance**: The speed is very important, so to gain the maximum amount of performance we decided to not include the server
+ 2. ** 
 
 ## Implementation
 
