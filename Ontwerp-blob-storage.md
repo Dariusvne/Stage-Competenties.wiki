@@ -27,7 +27,10 @@ We have to develop a file attachment in the productcard. The project uses Azure,
 Within this chapter the design will be shown using a class diagram and a sequence diagram. The class diagram shows the design for the implementation in the client. The sequence diagram will display the interaction between the Client, Server and Blob storage.
 
 ![Class Diagram](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/4d1418ec-a410-43f3-bb86-2683d9ddeed3)
+
 _Class Diagram_
+
+
 
 ![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
 
