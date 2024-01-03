@@ -14,7 +14,7 @@ The development task involves incorporating file attachments into product cards 
 
 * **Server implementation**: This approach involves using the server as an intermediary to send attachments to Azure Blob Storage. It offers the advantage of implementing input validation for incoming files. However, it introduces some latency as files must first traverse the server before reaching the blob storage.
 
-* **Client implementation**: In this scenario, the client directly communicates with Azure Blob Storage. This method prioritizes speed, as the server is bypassed in the communication process. Additionally, it allows for the handling of larger files without the need for temporary storage on the server. One drawback is the absence of direct input validation via the server, relying on Azure's capabilities to verify attachments.
+* **Client implementation**: In this scenario, the client directly communicates with Azure Blob Storage. This method prioritizes speed, as the server is bypassed in the communication process. Additionally, it allows for the handling of larger files without the need for temporary storage on the server. One drawback is the absence of direct input validation via the server, relying on Azure's capabilities to verify attachments. The implementation is inspired by this [Microsoft Documentation](https://learn.microsoft.com/en-us/azure/architecture/patterns/valet-key)
 
 # Reason for decision
 
