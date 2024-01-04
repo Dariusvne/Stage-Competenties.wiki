@@ -37,6 +37,11 @@ _Image 1: Class diagram_
 ### Context diagram
 
 This context diagram provides an overview of the flow and interactions among different components in the design:
+
+1. The Client gets the SAS token from the server
+2. The Server requests the SAS token from Azure
+3. Now that the Client has the SAS token it is able to send HTTP request to the blob directly.
+
 ![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
 
 _Image 2: Sequence diagram_
