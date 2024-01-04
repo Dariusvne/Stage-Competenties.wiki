@@ -46,6 +46,10 @@ This context diagram provides an overview of the flow and interactions among dif
 
 _Image 2: Sequence diagram_
 
+### Blob structure
+
+The organization of Blob storage will involve the creation of directories that correspond to the unique identifiers of product cards. Within each directory, images associated with a specific product card will be stored. This hierarchical structure ensures a systematic arrangement, enabling efficient retrieval of files associated with their respective product cards.
+
 ## Implications
 
 * When coming across unpredicted problems this document should be updated accordingly.
