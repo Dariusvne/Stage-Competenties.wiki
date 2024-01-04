@@ -26,7 +26,7 @@ The development task involves incorporating file attachments into product cards 
 
 This section outlines the design through a class diagram and a sequence diagram. The class diagram illustrates the structure of the client implementation, aligning with the code's unit structure. The sequence diagram illustrates the interaction among the Client, Server, and Azure Blob Storage.
 
-## Class diagram
+### Class diagram
 
 The code follows the same structure as the units within the productcard in the system:
 
@@ -34,7 +34,7 @@ The code follows the same structure as the units within the productcard in the s
 
 _Image 1: Class diagram_
 
-## Context diagram
+### Context diagram
 
 This context diagram provides an overview of the flow and interactions among different components in the design:
 ![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
@@ -43,4 +43,4 @@ _Image 2: Sequence diagram_
 
 ## Implications
 
-* When coming across unexpected behaviour we should change this document accordingly 
+* When coming across unpredicted problems this document should be updated accordingly.
