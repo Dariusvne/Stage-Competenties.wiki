@@ -50,6 +50,17 @@ _Image 2: Sequence diagram_
 
 The organization of Blob storage will involve the creation of directories that correspond to the unique identifiers of product cards. Within each directory, images associated with a specific product card will be stored. This hierarchical structure ensures a systematic arrangement, enabling efficient retrieval of files associated with their respective product cards.
 
+Example:
+
+  > 1635dd2b-208b-4861-85b1-7b62e7f7d127 (this is a productcard ID)
+     - image1.png
+     - image2.png
+     - test.csv
+  > 6a3cae00-e80d-4651-bda4-5440bc53609b
+     - example.pdf
+     - image3.pdf
+
+
 ## Implications
 
 * When coming across unpredicted problems this document should be updated accordingly.
