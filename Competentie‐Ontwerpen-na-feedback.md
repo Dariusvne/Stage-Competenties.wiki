@@ -12,12 +12,16 @@ The development task entails the integration of file attachments into product ca
 
 The specified acceptance criteria for this feature are as follows:
 
-1. A maximum limit of 10 attachments per product card.
-2. Support for all file types.
-3. A maximum file size allowance of 2 GB.
-4. Inclusion of a loading bar to indicate progress during user wait times.
-5. An overview that consolidates all uploaded files for easy reference.
-6. Optionally, a "nice-to-have" feature where users can continue working on the product card while waiting for file uploads to complete.
+1. Ability to add one or multiple files to the product card form.
+2. Overview of added files on a product card form.
+3. Overwriting a file with the same name and extension.
+4. Maximum of 10 attachments per product card.
+5. All file types are allowed.
+6. Maximum file size of 2 GB.
+7. Loading bar for smoother handling of large file uploads.
+8. User support during the uploading process.
+9. All displays of the product card form remain intact.
+10. Nice to have: Ability to continue working on the product card during file uploads.
 
 After careful consideration, Azure Blob Storage has been selected as the preferred solution for meeting these requirements. The subsequent section outlines the various implementation options that were explored in the decision-making process.
 
