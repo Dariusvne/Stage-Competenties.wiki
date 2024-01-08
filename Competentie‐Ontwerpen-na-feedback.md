@@ -81,3 +81,6 @@ Example:
 ## Implications
 
 * When coming across unpredicted problems this document should be updated accordingly.
+* Requesting the SAS token needs to be done correctly, implementing this the wrong would mean a huge exposure of user data.
+* Backups should be made regularly, this way the user data is not lost when experiencing a major bug.
+
