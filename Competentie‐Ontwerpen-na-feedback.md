@@ -1,0 +1,66 @@
+## Status
+
+In-progress 
+
+## Decision
+
+Implementation of the blob storage will be done communicating with the Azure blob directly from the client using provided diagrams.
+
+## Context
+
+The development task involves incorporating file attachments into product cards within the project, and Azure Blob Storage has been chosen as the solution for this requirement. Various implementation options were considered, and the subsequent section details these alternatives.
+
+# Options considered
+
+* **Server implementation**: This approach involves using the server as an intermediary to send attachments to Azure Blob Storage. It offers the advantage of implementing input validation for incoming files. However, it introduces some latency as files must first traverse the server before reaching the blob storage.
+
+* **Client implementation**: In this scenario, the client directly communicates with Azure Blob Storage. This method prioritizes speed, as the server is bypassed in the communication process. Additionally, it allows for the handling of larger files without the need for temporary storage on the server. One drawback is the absence of direct input validation via the server, relying on Azure's capabilities to verify attachments. The implementation is inspired by this [Microsoft Documentation](https://learn.microsoft.com/en-us/azure/architecture/patterns/valet-key)
+
+# Reason for decision
+
+ 1. **Performance**: Emphasizing speed is crucial, and opting for a direct client-to-blob approach maximizes performance by excluding the server from the communication flow.
+ 2. **Security**: The concern about malicious scripts within files is mitigated by the fact that the system never downloads user attachments. Thus, the decision to forego direct input validation on the client side is deemed acceptable.
+ 3. **Validation**: Input validation can be effectively carried out as files arrive in Azure Blob Storage.
+
+## Implementation
+
+This section outlines the design through a class diagram and a sequence diagram. The class diagram illustrates the structure of the client implementation, aligning with the code's unit structure. The sequence diagram illustrates the interaction among the Client, Server, and Azure Blob Storage.
+
+### Class diagram
+
+The code follows the same structure as the units within the productcard in the system:
+
+![Class Diagram](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/4d1418ec-a410-43f3-bb86-2683d9ddeed3)
+
+_Image 1: Class diagram_
+
+### Context diagram
+
+This context diagram provides an overview of the flow and interactions among different components in the design:
+
+1. The Client gets the SAS token from the server
+2. The Server requests the SAS token from Azure
+3. Now that the Client has the SAS token it is able to send HTTP request to the blob directly.
+
+![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
+
+_Image 2: Sequence diagram_
+
+### Blob structure
+
+The organization of Blob storage will involve the creation of directories that correspond to the unique identifiers of product cards. Within each directory, images associated with a specific product card will be stored. This hierarchical structure ensures a systematic arrangement, enabling efficient retrieval of files associated with their respective product cards.
+
+Example:
+
+  * 1635dd2b-208b-4861-85b1-7b62e7f7d127 (this is a productcard ID)
+     - image1.png
+     - image2.png
+     - test.csv
+  * 6a3cae00-e80d-4651-bda4-5440bc53609b
+     - example.pdf
+     - image3.pdf
+
+
+## Implications
+
+* When coming across unpredicted problems this document should be updated accordingly.
