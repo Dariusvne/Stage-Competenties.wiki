@@ -21,7 +21,7 @@ The specified acceptance criteria for this feature are as follows:
 7. Loading bar for smoother handling of large file uploads.
 8. User support during the uploading process.
 9. All displays of the product card form remain intact.
-10. Nice to have: Ability to continue working on the product card during file uploads.
+ 10. Nice to have: Ability to continue working on the product card during file uploads.
 
 After careful consideration, Azure Blob Storage has been selected as the preferred solution for meeting these requirements. The subsequent section outlines the various implementation options that were explored in the decision-making process.
 
