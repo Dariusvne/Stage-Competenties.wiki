@@ -27,7 +27,7 @@ After careful consideration, Azure Blob Storage has been selected as the preferr
 
 # Options considered
 
-* **Server implementation**: This approach involves using the server as an intermediary to send attachments to Azure Blob Storage. It offers the advantage of implementing input validation for incoming files. However, it introduces some latency as files must first traverse the server before reaching the blob storage. This would not be a problem if the acceptance criteria did not contain the requirement for larger files (<2GB)
+* **Server implementation**: This approach involves using the server as an intermediary to send attachments to Azure Blob Storage. It offers the advantage of implementing input validation for incoming files. However, it introduces some latency as files must first traverse the server before reaching the blob storage. This would not be a problem if the acceptance criteria did not contain the requirement for larger files, but when a user uploads such a big file it is bound to get slow.
 
 * **Client implementation**: In this scenario, the client directly communicates with Azure Blob Storage. This method prioritizes speed, as the server is bypassed in the communication process. Additionally, it allows for the handling of larger files without the need for temporary storage on the server. One drawback is the absence of direct input validation via the server, relying on Azure's capabilities to verify attachments. The implementation is inspired by this [Microsoft Documentation](https://learn.microsoft.com/en-us/azure/architecture/patterns/valet-key). 
 
@@ -60,6 +60,9 @@ This context diagram provides an overview of the flow and interactions among dif
 ![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
 
 _Image 2: Sequence diagram_
+
+
+We opted to request the SAS token through the server to control blob access. The client, treated as more straightforward, focuses on displaying data, while access logic is handled centrally on the server for enhanced security and control.
 
 ### Blob structure
 
