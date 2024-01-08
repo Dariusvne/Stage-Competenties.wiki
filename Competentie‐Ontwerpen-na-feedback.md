@@ -1,6 +1,6 @@
 ## Status
 
-In-progress 
+Accepted.
 
 ## Decision
 
