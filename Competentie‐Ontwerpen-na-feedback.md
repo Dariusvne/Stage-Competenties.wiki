@@ -4,17 +4,17 @@ In-progress
 
 ## Decision
 
-Implementation of the blob storage will be done communicating with the Azure blob directly from the client using provided diagrams.
+The decision to implement blob storage involves direct communication with Azure Blob Storage from the client, as depicted in the provided diagrams. This resolution emerged during a refinement session dedicated to discussing this particular aspect. Originating from the insights of Wema Wuyts (Software Architect) the team collectively opted for a client-side implementation.
 
 ## Context
 
-The development task involves incorporating file attachments into product cards within the project, and Azure Blob Storage has been chosen as the solution for this requirement. Various implementation options were considered, and the subsequent section details these alternatives.
+The development task involves incorporating file attachments into product cards within the project. The users wanted to be able to add attachment function as proof or extra information regarding a product card. Without the attachment the product card are less credible. Azure Blob Storage has been chosen as the solution for this requirement. Various implementation options were considered, and the subsequent section details these alternatives. 
 
 # Options considered
 
 * **Server implementation**: This approach involves using the server as an intermediary to send attachments to Azure Blob Storage. It offers the advantage of implementing input validation for incoming files. However, it introduces some latency as files must first traverse the server before reaching the blob storage.
 
-* **Client implementation**: In this scenario, the client directly communicates with Azure Blob Storage. This method prioritizes speed, as the server is bypassed in the communication process. Additionally, it allows for the handling of larger files without the need for temporary storage on the server. One drawback is the absence of direct input validation via the server, relying on Azure's capabilities to verify attachments. The implementation is inspired by this [Microsoft Documentation](https://learn.microsoft.com/en-us/azure/architecture/patterns/valet-key)
+* **Client implementation**: In this scenario, the client directly communicates with Azure Blob Storage. This method prioritizes speed, as the server is bypassed in the communication process. Additionally, it allows for the handling of larger files without the need for temporary storage on the server. One drawback is the absence of direct input validation via the server, relying on Azure's capabilities to verify attachments. The implementation is inspired by this [Microsoft Documentation](https://learn.microsoft.com/en-us/azure/architecture/patterns/valet-key). 
 
 # Reason for decision
 
