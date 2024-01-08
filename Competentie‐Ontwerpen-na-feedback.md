@@ -57,7 +57,7 @@ This context diagram provides an overview of the flow and interactions among dif
 2. The Server requests the SAS token from Azure
 3. Now that the Client has the SAS token it is able to send HTTP request to the blob directly.
 
-We opted to request the SAS token through the server to control blob access. The client, treated as more straightforward, focuses on displaying data, while access logic is handled centrally on the server for enhanced security and control.
+We chose to request the SAS token through the server to manage blob access effectively. This ensures that only the server has the authorization to request data from the blob. If the client were responsible for this process, it would lack the necessary authorization, leading to potential security issues. Centralizing this authorization on the server helps identify and control who requests the SAS, preventing unauthorized access to the data.
 
 ![image](https://github.com/Dariusvne/Competentie_Analyseren/assets/101554282/02f8e917-bb99-40e5-b5a4-7fd322d9ef81)
 
