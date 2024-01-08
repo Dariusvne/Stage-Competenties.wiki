@@ -33,9 +33,9 @@ After careful consideration, Azure Blob Storage has been selected as the preferr
 
 # Reason for decision
 
- 1. **Performance**: Emphasizing speed is crucial, and opting for a direct client-to-blob approach maximizes performance by excluding the server from the communication flow.
- 2. **Security**: The concern about malicious scripts within files is mitigated by the fact that the system never downloads user attachments. Thus, the decision to forego direct input validation on the client side is deemed acceptable.
- 3. **Validation**: Input validation can be effectively carried out as files arrive in Azure Blob Storage.
+ 1. **Performance**: Emphasizing speed is crucial, and opting for a direct client-to-blob approach maximizes performance by excluding the server from the communication flow.  However, it is important to note that the allowance of 2 GB-sized files introduces a potential challenge. Downloading such large files directly on the server could lead to significant delays and inefficiencies due to the substantial data volume involved.
+ 2. **Security**: The worry about malicious scripts in files is avoided by not having the system download any user attachments. The crucial aspect is ensuring that the SAS token request is routed through the server, as it prevents unauthorized access to any file, including those from other companies. This precaution is a must to protect the users and their data.  
+ 3. **Validation**: Input validation can be effectively carried out in the client and as files arrive in Azure Blob Storage. This way we ensure that all the acceptance criteria are met. 
 
 ## Implementation
 
